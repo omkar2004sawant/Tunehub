@@ -1,94 +1,244 @@
-<h1 align="center">🎶 Chatify - Realtime Spotify Clone with Global Chat 💬</h1>
+<h1 align="center">🎵 TuneHub - Real time Music Streaming Platform</h1>
 
 <p align="center">
-  <img src="https://res.cloudinary.com/danlxus36/image/upload/v1744712597/chatify_c0lu2l.png" width="600" />
-  <br />
-  <img src="https://res.cloudinary.com/danlxus36/image/upload/v1744712597/chatify3_dcyp2r.png" width="300" />
-  <img src="https://res.cloudinary.com/danlxus36/image/upload/v1744712597/chatify2_n5royn.png" width="300" />
-  <img src="https://res.cloudinary.com/danlxus36/image/upload/v1744712597/chatify4_bsfppn.png" width="300" />
+A modern Spotify-inspired music streaming platform with real-time global chat, live listening activity, secure authentication and an admin dashboard.
+</p>
+
+<p align="center">
+
+🌐 <a href="https://tunehub-1-65hn.onrender.com"><b>Live Demo</b></a>
+
 </p>
 
 ---
 
-### 🎧 What is Chatify?
+# 📸 Preview
 
-**Chatify** is a real-time music streaming web app — a modern Spotify-style clone that allows users to listen to music, chat live, and see what others are playing. Admins can upload albums and tracks to be shared across all users. This app does **not** use Spotify or YouTube APIs — all music is hosted and managed directly.
+> Add your screenshots here
 
----
+<p align="center">
+<img src="./frontend/public/screenshots/home.png" width="800"/>
+</p>
 
-### 🔥 Features
-
-- 🎵 Listen to music with play, next, and previous controls
-- 🔈 Adjust volume with a slider
-- 🎧 Admin dashboard to upload songs and create albums
-- 💬 Global real-time chat between all users
-- 👤 Online/offline user presence tracking
-- 👀 View what others are listening to in real-time
-- 📊 Analytics page for data insights (admin only)
-- ⚙️ Clerk authentication & Cloudinary integration
-- 🚀 Full-stack app with smooth UI and live updates
+<p align="center">
+<img src="./frontend/public/screenshots/admin.png" width="400"/>
+<img src="./frontend/public/screenshots/chat.png" width="400"/>
+</p>
 
 ---
 
-### 🛠️ Getting Started
+# ✨ Features
 
-#### 1. Clone the repo
+## 🎵 Music Streaming
 
-```bash
-git clone https://github.com/your-username/chatify.git
-cd chatify
-2. Add environment variables
-Create .env files in both the backend and frontend folders.
+- Stream songs instantly
+- Play / Pause
+- Previous / Next controls
+- Seek through songs
+- Volume control
+- Album pages
+- Featured playlists
+- Responsive music player
 
-backend/.env
+---
 
-env
-Copy
-Edit
+## 💬 Real-Time Chat
+
+- Global chat system
+- Instant messaging using Socket.IO
+- Online / Offline status
+- Live user presence
+- Real-time updates
+- See what other users are listening to
+
+---
+
+## 👤 Authentication
+
+- Google Sign In
+- Secure Clerk Authentication
+- Protected Routes
+- Admin Authorization
+
+---
+
+## 👑 Admin Dashboard
+
+- Upload Songs
+- Upload Albums
+- Delete Songs
+- Delete Albums
+- Dashboard Analytics
+- Manage Music Library
+
+---
+
+## ☁️ Cloud Storage
+
+- Cloudinary Image Upload
+- Cloudinary Audio Upload
+
+---
+
+# 🚀 Tech Stack
+
+## Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Zustand
+- React Router
+- Axios
+- Shadcn UI
+
+## Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- Socket.IO
+- Clerk
+- Cloudinary
+
+---
+
+# 📂 Project Structure
+
+```
+TuneHub
+│
+├── backend
+│   ├── controller
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── lib
+│   └── seeds
+│
+├── frontend
+│   ├── src
+│   ├── public
+│   └── assets
+│
+└── README.md
+```
+
+---
+
+# ⚙️ Environment Variables
+
+## Backend (.env)
+
+```env
 PORT=5000
-MONGODB_URI=your_mongodb_connection
-ADMIN_EMAIL=admin@example.com
+
+MONGODB_URI=YOUR_MONGODB_URI
+
+ADMIN_EMAIL=YOUR_ADMIN_EMAIL
+
 NODE_ENV=development
 
-CLOUDINARY_API_KEY=your_cloudinary_key
-CLOUDINARY_API_SECRET=your_cloudinary_secret
-CLOUDINARY_CLOUD_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=YOUR_KEY
+CLOUDINARY_API_SECRET=YOUR_SECRET
+CLOUDINARY_CLOUD_NAME=YOUR_CLOUD_NAME
 
-CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-CLERK_SECRET_KEY=your_clerk_secret_key
+CLERK_SECRET_KEY=YOUR_SECRET_KEY
+```
 
-frontend/.env
+---
 
-VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-🚀 Run the App
-From the root folder:
+## Frontend (.env)
 
-npm install       # Install both frontend & backend dependencies
-npm run build     # Builds the frontend
-npm run start     # Starts the backend server and serves frontend
-The app will be available at http://localhost:5000
+```env
+VITE_CLERK_PUBLISHABLE_KEY=YOUR_PUBLISHABLE_KEY
+```
 
-🧰 Tech Stack
-Frontend: React, Vite, Tailwind CSS, Zustand
+---
 
-Backend: Node.js, Express, MongoDB, Mongoose
+# 🛠 Installation
 
-Authentication: Clerk
+Clone the repository
 
-File Uploads: Cloudinary
+```bash
+git clone https://github.com/omkar2004sawant/TuneHub.git
+```
 
-Realtime Communication: Socket.IO
+Move into the project
 
-👑 Admin Dashboard
-Admins (based on the ADMIN_EMAIL in .env) can:
+```bash
+cd TuneHub
+```
 
-Create new albums
+Install Backend
 
-Upload songs
+```bash
+cd backend
+npm install
+```
 
-View aggregated user/music data
+Install Frontend
 
-🧑‍💻 Author
-Made with ❤️ by Radwan Mansur
-GitHub: ReactRay
-love you guys!
+```bash
+cd ../frontend
+npm install
+```
+
+---
+
+# ▶️ Run Locally
+
+Backend
+
+```bash
+cd backend
+npm run dev
+```
+
+Frontend
+
+```bash
+cd frontend
+npm run dev
+```
+
+---
+
+# 🌍 Live Demo
+
+**Render**
+
+https://tunehub-1-65hn.onrender.com
+
+---
+
+# 🎯 Highlights
+
+- 🎵 Spotify Inspired UI
+- 💬 Real-Time Chat
+- ⚡ Socket.IO Integration
+- 🔐 Clerk Authentication
+- ☁️ Cloudinary Storage
+- 📊 Admin Dashboard
+- 📱 Responsive Design
+- 🚀 Full Stack MERN Architecture
+
+---
+
+# 👨‍💻 Author
+
+### Omkar Sawant
+
+GitHub
+
+https://github.com/omkar2004sawant
+
+LinkedIn
+
+https://linkedin.com/in/osomkarsawant
+
+---
+
+## ⭐ If you like this project, don't forget to star the repository!
