@@ -17,12 +17,12 @@ A modern Spotify-inspired music streaming platform with real-time global chat, l
 > Add your screenshots here
 
 <p align="center">
-<img src="./frontend/public/screenshots/home.png" width="800"/>
+<img src="frontend/public/screenshots/home.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="./frontend/public/screenshots/admin.png" width="400"/>
-<img src="./frontend/public/screenshots/chat.png" width="400"/>
+<img src="frontend/public/screenshots/admin.png" width="400"/>
+<img src="frontend/public/screenshots/chat.png" width="400"/>
 </p>
 
 ---
