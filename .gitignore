@@ -1,0 +1,10 @@
+.env
+node_modules
+.vscode/*
+
+frontend/node_modules
+backend/node_modules
+
+frontend/dist
+frontend/build.log
+frontend/tsconfig.tsbuildinfo
