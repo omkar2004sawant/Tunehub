@@ -1,7 +1,7 @@
 {
-  "name": "chatify-(spotify-with-chat)",
+  "name": "TuneHub",
   "version": "1.0.0",
-  "description": "<h1 align=\"center\">Realtime Spotify Application ✨</h1>",
+  "description": "🎵 TuneHub - Real-time Music Streaming Platform",
   "main": "index.js",
 "scripts": {
 		"build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
